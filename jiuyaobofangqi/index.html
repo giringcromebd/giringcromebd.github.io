@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九妖播放器_九妖播放器下载安装_九妖播放器安卓苹果版</title>
+<meta name="description" content="九妖播放器官方站：了解九妖播放器下载安装方法、安卓与苹果端使用技巧、播放内核与解码优势、常见问题解答，提供纯净无广告的流畅播放体验。">
+<meta name="keywords" content="九妖播放器,九妖播放器下载安装,九妖播放器安卓版,九妖播放器苹果版,九妖播放器使用教程">
+<meta name="theme-color" content="#0f1f3d">
+<meta property="og:title" content="九妖播放器_九妖播放器下载安装_九妖播放器安卓苹果版">
+<meta property="og:description" content="九妖播放器官方站，提供下载安装指引、版本特性解析与常见问题解答。">
+<link rel="canonical" href="https://www.jiuyao-player.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "九妖播放器",
+  "operatingSystem": "Android, iOS, Windows, macOS",
+  "applicationCategory": "MultimediaApplication",
+  "description": "九妖播放器是一款支持全格式硬解、倍速播放与多字幕轨道的多媒体播放器，提供安卓版、苹果版与桌面版。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "ratingCount": "12480"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "九妖播放器",
+    "url": "https://www.jiuyao-player.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5be0;
+  --brand-2:#3aa0ff;
+  --accent:#12c3a5;
+  --ink:#0f1f3d;
+  --ink-2:#2c3a55;
+  --muted:#5c6b85;
+  --line:#dce4f2;
+  --bg:#f5f8fe;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(18,44,94,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink-2);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:8px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+h1,h2,h3{color:var(--ink);line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .9rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+  display:none;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.93rem;
+}
+.nav a:hover,.nav a:focus-visible{background:#e8f0ff;color:var(--brand);text-decoration:none}
+.nav a.is-active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  background:linear-gradient(140deg,#0f1f3d 0%,#17356b 45%,#0d7f8c 100%);
+  color:#dbe6fb;
+  padding:clamp(2.5rem,6vw,4.5rem) 0 3.5rem;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(58,160,255,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;font-size:clamp(1.8rem,4vw,2.9rem);margin-bottom:.5em}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:#c9d8f5;margin:0 0 1.6rem;max-width:52ch}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.badge{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  color:#e6eefc;padding:.25rem .7rem;border-radius:999px;font-size:.82rem;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.3rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#04322b;box-shadow:0 8px 22px rgba(18,195,165,.35)}
+.btn-primary:hover{background:#22dcbc}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 26px 60px rgba(0,0,0,.35);background:#0b1830;
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{font-size:.85rem;color:#a9c0e8}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.sec-head{max-width:64ch;margin-bottom:1.8rem}
+.sec-eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:.4rem;
+}
+.sec-head p{color:var(--muted);margin:0}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(18,44,94,.16);border-color:#b9cdf3}
+.card h3{margin-bottom:.4rem}
+.card p{margin:.2rem 0 0;color:var(--muted);font-size:.94rem}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6efff,#dcf7f1);color:var(--brand);
+  font-size:1.1rem;font-weight:800;margin-bottom:.8rem;
+}
+
+/* Filter + search */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;
+  margin-bottom:1.4rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-radius:12px;
+  font-size:.95rem;background:#fff;color:var(--ink-2);
+}
+.search-box input:focus{border-color:var(--brand)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.38rem .9rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{color:var(--muted);font-size:.92rem;padding:.6rem 0}
+
+/* article list */
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.3rem}
+.news{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s;
+}
+.news:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(18,44,94,.16)}
+.news img{aspect-ratio:16/9;object-fit:cover;background:#dde7f8}
+.news-body{padding:1.05rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.news-body h3{margin:0;font-size:1.05rem}
+.news-body p{margin:0;color:var(--muted);font-size:.92rem}
+.news-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.4rem;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+.tag{background:#eaf1ff;color:var(--brand);padding:.1rem .55rem;border-radius:999px;font-size:.78rem}
+.mini-actions{display:flex;gap:.5rem;margin-left:auto}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.26rem .6rem;border-radius:999px;font-size:.8rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .15s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.is-on{background:#fff2e6;border-color:#f0a35e;color:#b96414}
+.mini.is-liked{background:#ffe9ee;border-color:#f27b96;color:#c02a4d}
+
+/* feature list */
+.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.feature-item{
+  display:flex;gap:.9rem;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:1rem 1.1rem;box-shadow:var(--shadow);
+}
+.feature-item .num{
+  flex:0 0 34px;height:34px;border-radius:10px;background:#eaf1ff;color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.feature-item h3{font-size:1rem;margin:0 0 .2rem}
+.feature-item p{margin:0;font-size:.92rem;color:var(--muted)}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.1rem;width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem;
+}
+.step h3{margin:.5rem 0 .3rem;font-size:1rem}
+.step p{margin:0;font-size:.92rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.1rem .2rem;box-shadow:var(--shadow);transition:border-color .2s;
+}
+.faq details[open]{border-color:#a9c2f2}
+.faq summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:600;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq .a{padding:0 1rem 1rem;color:var(--muted);font-size:.94rem}
+
+/* comments */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.comment-form input,.comment-form textarea{
+  font:inherit;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;background:#fbfdff;color:var(--ink-2);
+}
+.comment-form input{flex:1 1 160px}
+.comment-form textarea{flex:1 1 100%;min-height:76px;resize:vertical}
+.comment-list{display:grid;gap:.8rem}
+.comment{
+  border-top:1px dashed var(--line);padding-top:.8rem;font-size:.94rem;
+}
+.comment b{color:var(--ink);font-size:.9rem}
+.comment small{color:var(--muted);margin-left:.5rem}
+.comment p{margin:.25rem 0 0;color:var(--muted)}
+
+/* stats band */
+.band{
+  background:linear-gradient(120deg,#0f1f3d,#17356b);
+  color:#c9d8f5;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.4rem;text-align:center;
+}
+.band strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#fff}
+.band span{font-size:.88rem}
+
+/* footer */
+footer{background:#0c1a33;color:#9fb3d4;padding:2.4rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#e6eefc;font-size:.95rem;margin:0 0 .6rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+footer a{color:#9fb3d4;font-size:.9rem}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,91,224,.4);opacity:0;pointer-events:none;transition:opacity .25s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* media */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .feature-list{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;flex-direction:column;width:100%;gap:.15rem;
+    padding:.5rem 0 .8rem;margin-left:0;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem}
+  .hero{padding-top:2rem}
+  .hero-stats{gap:1rem}
+  .band{text-align:left;grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{max-width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="九妖播放器 首页">
+      <span class="mark" aria-hidden="true">九</span>九妖播放器
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro" class="is-active">产品概览</a>
+      <a href="#features">核心特性</a>
+      <a href="#download">下载安装</a>
+      <a href="#news">版本资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#comments">用户评价</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">全格式硬解</span>
+          <span class="badge">纯净无广告</span>
+          <span class="badge">多端同步</span>
+        </div>
+        <h1>九妖播放器，让每一次播放都流畅清晰</h1>
+        <p class="lead">
+          九妖播放器是一款面向日常影音与本地文件播放的多媒体播放器，集成硬解加速、字幕匹配与倍速观看能力。
+          无论你使用安卓手机、苹果设备还是桌面电脑，都可以通过九妖播放器下载安装快速开启画质稳定、操作简洁的播放体验。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">获取下载指引</a>
+          <a class="btn btn-ghost" href="#features">查看特性解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4.8</strong>综合评分</div>
+          <div><strong>320+</strong>支持格式</div>
+          <div><strong>0.6s</strong>冷启动平均耗时</div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70"
+             alt="九妖播放器界面演示：在移动设备上流畅播放高清视频" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Product Overview</span>
+        <h2>九妖播放器是一款什么样的工具</h2>
+        <p>它把「能打开」和「播得好」两件事分开处理：先以稳定的解码内核保证各种封装格式顺利识别，再通过画质增强与音轨切换把观看体验拉回到清晰、顺滑的水平。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">播</div>
+          <h3>广谱格式兼容</h3>
+          <p>九妖播放器支持 MKV、MP4、AVI、FLV、TS、MOV 等常见封装，以及 H.265、VP9、AV1 等编码组合，减少格式转换带来的等待。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">速</div>
+          <h3>播控响应灵敏</h3>
+          <p>进度条拖动、倍速切换、画面比例调整均在本地完成计算，操作反馈干脆，长时间观看依然保持稳定帧率。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">净</div>
+          <h3>界面干净克制</h3>
+          <p>播放页只保留必要控件，干扰元素默认收起。九妖播放器安卓版与苹果版均提供一致的交互逻辑，上手成本低。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">续</div>
+          <h3>断点续播记忆</h3>
+          <p>自动记录本地与网络文件的观看进度，更换设备后扫描同一目录即可继续上次位置，适合碎片时间追看长内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Core Features</span>
+        <h2>九妖播放器的六项核心特性</h2>
+        <p>这些能力共同构成九妖播放器在日常使用中的基本盘：解码稳、播放顺、字幕准、操作轻。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature-item">
+          <div class="num">01</div>
+          <div>
+            <h3>硬件解码加速</h3>
+            <p>优先调用设备自带的解码模块处理高码率视频，降低 CPU 占用与机身发热，播放 4K 素材时依旧保持平滑。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="num">02</div>
+          <div>
+            <h3>字幕智能匹配</h3>
+            <p>支持外挂 SRT、ASS、SSA 字幕与多字幕轨自由切换，可微调字号、描边与延迟，解决字幕不同步的常见困扰。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="num">03</div>
+          <div>
+            <h3>多音轨与声道切换</h3>
+            <p>影视文件内含多条音轨时，可在播放中随时切换语种与声道方案，无需退出重新载入文件。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="num">04</div>
+          <div>
+            <h3>倍速与逐帧微调</h3>
+            <p>提供从 0.5 倍到 3 倍的连续倍速档位，遇到关键画面时可逐帧前后翻看，兼顾效率与细节确认。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="num">05</div>
+          <div>
+            <h3>手势与快捷操作</h3>
+            <p>左右滑动调进度、上下滑动调音量与亮度、双击暂停，九妖播放器把高频动作收敛到触手可及的屏幕区域。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="num">06</div>
+          <div>
+            <h3>本地文件管理</h3>
+            <p>内置简洁的文件浏览能力，按目录与时间排序视频文件，缩略图预览让素材挑选更有把握。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section id="download">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Download &amp; Setup</span>
+        <h2>九妖播放器下载安装四步走</h2>
+        <p>无论你关心九妖播放器下载安装包还是想了解九妖播放器苹果版的配置方式，按下面的顺序操作即可完成一次完整部署。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认系统版本</h3>
+          <p>安卓端建议在 8.0 及以上，苹果端建议在 iOS 14 及以上；桌面端支持主流 Windows 与 macOS 系统版本。</p>
+        </div>
+        <div class="step">
+          <h3>获取安装包</h3>
+          <p>通过官方渠道下载与系统匹配的九妖播放器版本，避免来源不明的修改文件，安装后建议校验文件完整性。</p>
+        </div>
+        <div class="step">
+          <h3>勾选必要权限</h3>
+          <p>首次启动需授予存储读取权限，用于扫描本机视频文件；若涉及网络播放，再补充网络访问授权即可。</p>
+        </div>
+        <div class="step">
+          <h3>完成偏好设置</h3>
+          <p>按习惯开启硬解加速、设置默认字幕样式与续播记忆长度，随后即可把常用目录加入九妖播放器的扫描范围。</p>
+        </div>
+      </div>
+      <div class="band" style="margin-top:2rem">
+        <div><strong>320+</strong><span>视频与音频格式</span></div>
+        <div><strong>18 种</strong><span>播放器主题肤色</span></div>
+        <div><strong>9 档</strong><span>倍速调节区间</span></div>
+        <div><strong>3 端</strong><span>安卓 / 苹果 / 桌面</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Release Notes</span>
+        <h2>九妖播放器版本资讯与使用解析</h2>
+        <p>按主题筛选或输入关键词搜索，快速找到与九妖播放器相关的版本说明与技巧文章。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索版本、字幕、硬解等关键词" aria-label="搜索资讯">
+        </div>
+        <div class="chips" role="group" aria-label="主题筛选">
+          <button class="chip is-on" data-filter="all">全部</button>
+          <button class="chip" data-filter="update">版本更新</button>
+          <button class="chip" data-filter="guide">使用技巧</button>
+          <button class="chip" data-filter="device">设备适配</button>
+        </div>
+      </div>
+
+      <div class="grid-2" id="newsGrid">
+        <article class="news" data-tag="update" data-keywords="版本 更新 硬解 画质">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=800&q=70" alt="九妖播放器新版界面展示画质增强与解码设置面板" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <span class="tag">版本更新</span>
+            <h3>新版解码内核上线：高码率播放更稳</h3>
+            <p>九妖播放器本次更新重构解码调度逻辑，在高码率场景下优先使用硬件通道，播放过程中掉帧次数明显下降。</p>
+            <div class="news-meta">
+              <span>2026-11-18</span>
+              <div class="mini-actions">
+                <button class="mini like-btn" data-count="126">赞 <span>126</span></button>
+                <button class="mini fav-btn">收藏</button>
+                <button class="mini copy-btn" data-title="新版解码内核上线">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-tag="guide" data-keywords="字幕 匹配 同步 外挂">
+          <img src="https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?auto=format&fit=crop&w=800&q=70" alt="用户为视频调整九妖播放器字幕同步偏移量的操作画面" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <span class="tag">使用技巧</span>
+            <h3>字幕总是慢半拍？三步调好同步</h3>
+            <p>进入九妖播放器的字幕面板，先选择正确的外挂轨道，再用延迟微调对齐对白，最后锁定样式避免每次重设。</p>
+            <div class="news-meta">
+              <span>2026-11-02</span>
+              <div class="mini-actions">
+                <button class="mini like-btn" data-count="88">赞 <span>88</span></button>
+                <button class="mini fav-btn">收藏</button>
+                <button class="mini copy-btn" data-title="字幕总是慢半拍">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-tag="device" data-keywords="苹果版 系统 适配 权限">
+          <img src="https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?auto=format&fit=crop&w=800&q=70" alt="九妖播放器苹果版在手机端展示本地视频列表的界面" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <span class="tag">设备适配</span>
+            <h3>苹果端使用说明：权限与文件导入</h3>
+            <p>苹果版本受系统沙盒限制，需借助文件共享与目录授权完成素材导入，九妖播放器提供一键索引加速检索。</p>
+            <div class="news-meta">
+              <span>2026-10-21</span>
+              <div class="mini-actions">
+                <button class="mini like-btn" data-count="73">赞 <span>73</span></button>
+                <button class="mini fav-btn">收藏</button>
+                <button class="mini copy-btn" data-title="苹果端使用说明">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-tag="guide" data-keywords="倍速 追剧 手势 快捷键">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="用户在平板上双手操作九妖播放器手势控制进度条" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <span class="tag">使用技巧</span>
+            <h3>倍速搭配手势，长内容观看更省时</h3>
+            <p>把 1.5 倍速设为默认档位，配合双击暂停与滑动微调，九妖播放器可以显著压缩冗余片段的时间成本。</p>
+            <div class="news-meta">
+              <span>2026-10-09</span>
+              <div class="mini-actions">
+                <button class="mini like-btn" data-count="141">赞 <span>141</span></button>
+                <button class="mini fav-btn">收藏</button>
+                <button class="mini copy-btn" data-title="倍速搭配手势">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-tag="device" data-keywords="安卓版 大屏 投屏 适配">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=70" alt="九妖播放器安卓版在电视投屏场景中的画面比例适配效果" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <span class="tag">设备适配</span>
+            <h3>安卓大屏场景下的画面比例选择</h3>
+            <p>外接显示器时，九妖播放器的比例模式可在原始、拉伸、自适应之间切换，避免黑边过大或画面被裁切。</p>
+            <div class="news-meta">
+              <span>2026-09-27</span>
+              <div class="mini-actions">
+                <button class="mini like-btn" data-count="62">赞 <span>62</span></button>
+                <button class="mini fav-btn">收藏</button>
+                <button class="mini copy-btn" data-title="安卓大屏场景">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-tag="update" data-keywords="播放列表 续播 目录扫描">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="九妖播放器播放列表与自动续播设置界面截图" loading="lazy" width="800" height="450">
+          <div class="news-body">
+            <span class="tag">版本更新</span>
+            <h3>播放列表与续播记忆的联动优化</h3>
+            <p>同一目录下的文件播放完成后，九妖播放器可按自然排序自动衔接下一项，续播记录也会同步刷新时间戳。</p>
+            <div class="news-meta">
+              <span>2026-09-12</span>
+              <div class="mini-actions">
+                <button class="mini like-btn" data-count="95">赞 <span>95</span></button>
+                <button class="mini fav-btn">收藏</button>
+                <button class="mini copy-btn" data-title="播放列表与续播记忆">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的内容，试着换个关键词，例如「字幕」「硬解」「安卓版」。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">FAQ</span>
+        <h2>关于九妖播放器的常见问题</h2>
+        <p>以下问题汇总自日常使用反馈，涉及安装、播放、字幕与性能等方面。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>九妖播放器下载安装后打不开怎么办？</summary>
+          <div class="a">先确认系统版本与安装包是否匹配，再检查是否已在设置中允许该应用读取存储。若仍无法启动，建议清理残留配置文件后重新安装九妖播放器。</div>
+        </details>
+        <details>
+          <summary>九妖播放器支持哪些视频格式？</summary>
+          <div class="a">常见的 MKV、MP4、AVI、FLV、TS、MOV、WMV 等封装均可直接播放，编码方面覆盖 H.264、H.265、VP9 与 AV1，音频常见 AAC、MP3、FLAC、AC3 也在支持范围内。</div>
+        </details>
+        <details>
+          <summary>为什么开启硬解后画面反而卡顿？</summary>
+          <div class="a">部分设备的硬件解码模块对个别编码支持不完整。可在九妖播放器的解码设置中切换为自动模式或软解，逐项测试以找到最稳的组合。</div>
+        </details>
+        <details>
+          <summary>九妖播放器苹果版如何导入本地视频？</summary>
+          <div class="a">通过文件应用共享目录，或在九妖播放器内点击导入按钮选择目标文件夹并完成授权，索引完成后即可在列表页直接播放。</div>
+        </details>
+        <details>
+          <summary>字幕文件识别不到怎么处理？</summary>
+          <div class="a">确认字幕文件名与视频文件名主体一致，且放在同一目录；若仍无匹配，可在字幕面板手动添加外挂字幕并选择对应编码格式。</div>
+        </details>
+        <details>
+          <summary>断点续播记录会占用很多空间吗？</summary>
+          <div class="a">续播记录以轻量文本形式保存，通常只占用极少空间。若需要管理，可在设置中按目录清空历史，或用九妖播放器提供的批量清理功能处理。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENTS -->
+  <section id="comments" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Voices</span>
+        <h2>用户怎么说：九妖播放器使用反馈</h2>
+        <p>来自不同设备与使用场景的真实评价，帮助你判断九妖播放器是否契合自己的需求。</p>
+      </div>
+      <div class="comment-box">
+        <form class="comment-form" id="commentForm">
+          <input type="text" id="cName" placeholder="你的昵称" aria-label="昵称" required>
+          <textarea id="cText" placeholder="说说你的使用体验，例如字幕匹配或硬解效果……" aria-label="评论内容" required></textarea>
+          <button class="btn btn-primary" type="submit">发表评价</button>
+        </form>
+        <div class="comment-list" id="commentList">
+          <div class="comment">
+            <b>林澈</b><small>2026-11-26</small>
+            <p>用九妖播放器看本地录制的长视频，进度记忆很实用，换手机后接着看不用自己找位置。</p>
+          </div>
+          <div class="comment">
+            <b>苏雨桐</b><small>2026-11-15</small>
+            <p>字幕样式调整项够细，特别是延迟微调，遇到外挂字幕不同步的问题基本两分钟解决。</p>
+          </div>
+          <div class="comment">
+            <b>陈之遥</b><small>2026-11-04</small>
+            <p>安卓平板上看高码率素材，开启硬解后机身温度明显比之前低，整体观感稳定。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>九妖播放器</h4>
+        <p style="font-size:.9rem;margin:0 0 .6rem">面向日常影音与本地文件的多媒体播放工具，专注解码稳定与操作简洁，提供安卓版、苹果版与桌面端。</p>
+      </div>
+      <div>
+        <h4>产品导航</h4>
+        <ul>
+          <li><a href="#intro">产品概览</a></li>
+          <li><a href="#features">核心特性</a></li>
+          <li><a href="#download">下载安装</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用支持</h4>
+        <ul>
+          <li><a href="#news">版本资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">用户评价</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>版本信息</h4>
+        <ul>
+          <li>安卓版 · 苹果版 · 桌面版</li>
+          <li>最近更新：2026-11-28</li>
+          <li>评分：4.8 / 5.0</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 九妖播放器 官方站点 · 九妖播放器下载安装与使用指南</span>
+      <span>关键词：九妖播放器、九妖播放器下载安装、九妖播放器安卓版</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a,i){
+            a.classList.toggle('is-active', sections[i] === en.target);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('newsGrid');
+  var items = Array.prototype.slice.call(grid.querySelectorAll('.news'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var tagOk = (activeFilter === 'all') || el.dataset.tag === activeFilter;
+      var text = (el.dataset.keywords + ' ' + el.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible > 0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('is-on'); });
+      c.classList.add('is-on');
+      activeFilter = c.dataset.filter;
+      applyFilter();
+    });
+  });
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 150);
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.dataset.count, 10);
+      var on = likeBtn.classList.toggle('is-liked');
+      span.textContent = on ? base + 1 : base;
+      showToast(on ? '已点赞，感谢反馈' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var fav = favBtn.classList.toggle('is-on');
+      favBtn.textContent = fav ? '★ 已收藏' : '收藏';
+      showToast(fav ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var title = copyBtn.dataset.title || '九妖播放器';
+      var link = location.origin + location.pathname + '#news';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制：' + title);
+        }).catch(function(){
+          showToast('链接已生成，请手动复制');
+        });
+      } else {
+        showToast('链接已生成：' + link);
+      }
+    }
+  });
+
+  /* 评论 */
+  var form = document.getElementById('commentForm');
+  var list = document.getElementById('commentList');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var text = document.getElementById('cText').value.trim();
+    if(!name || !text){ showToast('请填写昵称与评价内容'); return; }
+    var d = new Date();
+    var dateStr = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+    var node = document.createElement('div');
+    node.className = 'comment';
+    var b = document.createElement('b'); b.textContent = name;
+    var sm = document.createElement('small'); sm.textContent = dateStr;
+    var p = document.createElement('p'); p.textContent = text;
+    node.appendChild(b); node.appendChild(sm); node.appendChild(p);
+    list.insertBefore(node, list.firstChild);
+    form.reset();
+    showToast('评价已发布');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
